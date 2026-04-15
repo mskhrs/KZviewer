@@ -1,0 +1,6 @@
+// Copy this file to LocalOverrides.xcconfig and set your local values.
+// This file is ignored by Git.
+
+// Example:
+// DEVELOPMENT_TEAM = YOURTEAMID
+// BUNDLE_ID_PREFIX = com.yourdomain

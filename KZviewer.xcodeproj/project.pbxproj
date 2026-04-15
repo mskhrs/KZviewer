@@ -1,0 +1,568 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		F46BBE322F3AC1D600AD90A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F46BBE182F3AC1D500AD90A7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F46BBE1F2F3AC1D500AD90A7;
+			remoteInfo = KZviewer;
+		};
+		F46BBE3C2F3AC1D600AD90A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F46BBE182F3AC1D500AD90A7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F46BBE1F2F3AC1D500AD90A7;
+			remoteInfo = KZviewer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F46BBE202F3AC1D500AD90A7 /* KZviewer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KZViewer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F46BBE312F3AC1D600AD90A7 /* KZviewerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KZviewerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F46BBE3B2F3AC1D600AD90A7 /* KZviewerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KZviewerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F6000000000001 /* KZviewerApp.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = KZviewerApp.xcconfig; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000000002 /* KZviewerTests.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = KZviewerTests.xcconfig; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000000003 /* KZviewerUITests.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = KZviewerUITests.xcconfig; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000000004 /* LocalOverrides.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = LocalOverrides.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F46BBE222F3AC1D500AD90A7 /* KZviewer */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = KZviewer;
+			sourceTree = "<group>";
+		};
+		F46BBE342F3AC1D600AD90A7 /* KZviewerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = KZviewerTests;
+			sourceTree = "<group>";
+		};
+		F46BBE3E2F3AC1D600AD90A7 /* KZviewerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = KZviewerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F46BBE1D2F3AC1D500AD90A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F46BBE2E2F3AC1D600AD90A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F46BBE382F3AC1D600AD90A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1B2C3D4E5F6000000000010 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F6000000000001 /* KZviewerApp.xcconfig */,
+				A1B2C3D4E5F6000000000002 /* KZviewerTests.xcconfig */,
+				A1B2C3D4E5F6000000000003 /* KZviewerUITests.xcconfig */,
+				A1B2C3D4E5F6000000000004 /* LocalOverrides.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		F46BBE172F3AC1D500AD90A7 = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F6000000000010 /* Config */,
+				F46BBE222F3AC1D500AD90A7 /* KZviewer */,
+				F46BBE342F3AC1D600AD90A7 /* KZviewerTests */,
+				F46BBE3E2F3AC1D600AD90A7 /* KZviewerUITests */,
+				F46BBE212F3AC1D500AD90A7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F46BBE212F3AC1D500AD90A7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F46BBE202F3AC1D500AD90A7 /* KZviewer.app */,
+				F46BBE312F3AC1D600AD90A7 /* KZviewerTests.xctest */,
+				F46BBE3B2F3AC1D600AD90A7 /* KZviewerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F46BBE1F2F3AC1D500AD90A7 /* KZviewer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F46BBE452F3AC1D600AD90A7 /* Build configuration list for PBXNativeTarget "KZviewer" */;
+			buildPhases = (
+				F46BBE1C2F3AC1D500AD90A7 /* Sources */,
+				F46BBE1D2F3AC1D500AD90A7 /* Frameworks */,
+				F46BBE1E2F3AC1D500AD90A7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F46BBE222F3AC1D500AD90A7 /* KZviewer */,
+			);
+			name = KZviewer;
+			packageProductDependencies = (
+			);
+			productName = KZviewer;
+			productReference = F46BBE202F3AC1D500AD90A7 /* KZviewer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F46BBE302F3AC1D600AD90A7 /* KZviewerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F46BBE482F3AC1D600AD90A7 /* Build configuration list for PBXNativeTarget "KZviewerTests" */;
+			buildPhases = (
+				F46BBE2D2F3AC1D600AD90A7 /* Sources */,
+				F46BBE2E2F3AC1D600AD90A7 /* Frameworks */,
+				F46BBE2F2F3AC1D600AD90A7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F46BBE332F3AC1D600AD90A7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F46BBE342F3AC1D600AD90A7 /* KZviewerTests */,
+			);
+			name = KZviewerTests;
+			packageProductDependencies = (
+			);
+			productName = KZviewerTests;
+			productReference = F46BBE312F3AC1D600AD90A7 /* KZviewerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F46BBE3A2F3AC1D600AD90A7 /* KZviewerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F46BBE4B2F3AC1D600AD90A7 /* Build configuration list for PBXNativeTarget "KZviewerUITests" */;
+			buildPhases = (
+				F46BBE372F3AC1D600AD90A7 /* Sources */,
+				F46BBE382F3AC1D600AD90A7 /* Frameworks */,
+				F46BBE392F3AC1D600AD90A7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F46BBE3D2F3AC1D600AD90A7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F46BBE3E2F3AC1D600AD90A7 /* KZviewerUITests */,
+			);
+			name = KZviewerUITests;
+			packageProductDependencies = (
+			);
+			productName = KZviewerUITests;
+			productReference = F46BBE3B2F3AC1D600AD90A7 /* KZviewerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F46BBE182F3AC1D500AD90A7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					F46BBE1F2F3AC1D500AD90A7 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					F46BBE302F3AC1D600AD90A7 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = F46BBE1F2F3AC1D500AD90A7;
+					};
+					F46BBE3A2F3AC1D600AD90A7 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = F46BBE1F2F3AC1D500AD90A7;
+					};
+				};
+			};
+			buildConfigurationList = F46BBE1B2F3AC1D500AD90A7 /* Build configuration list for PBXProject "KZviewer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F46BBE172F3AC1D500AD90A7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F46BBE212F3AC1D500AD90A7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F46BBE1F2F3AC1D500AD90A7 /* KZviewer */,
+				F46BBE302F3AC1D600AD90A7 /* KZviewerTests */,
+				F46BBE3A2F3AC1D600AD90A7 /* KZviewerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F46BBE1E2F3AC1D500AD90A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F46BBE2F2F3AC1D600AD90A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F46BBE392F3AC1D600AD90A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F46BBE1C2F3AC1D500AD90A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F46BBE2D2F3AC1D600AD90A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F46BBE372F3AC1D600AD90A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F46BBE332F3AC1D600AD90A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F46BBE1F2F3AC1D500AD90A7 /* KZviewer */;
+			targetProxy = F46BBE322F3AC1D600AD90A7 /* PBXContainerItemProxy */;
+		};
+		F46BBE3D2F3AC1D600AD90A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F46BBE1F2F3AC1D500AD90A7 /* KZviewer */;
+			targetProxy = F46BBE3C2F3AC1D600AD90A7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F46BBE432F3AC1D600AD90A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F46BBE442F3AC1D600AD90A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		F46BBE462F3AC1D600AD90A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A1B2C3D4E5F6000000000001 /* KZviewerApp.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KZviewer/KZviewer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"KZviewer/Preview Content\"";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KZViewer;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = KZViewer;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F46BBE472F3AC1D600AD90A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A1B2C3D4E5F6000000000001 /* KZviewerApp.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KZviewer/KZviewer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"KZviewer/Preview Content\"";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KZViewer;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = KZViewer;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F46BBE492F3AC1D600AD90A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A1B2C3D4E5F6000000000002 /* KZviewerTests.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KZViewer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KZViewer";
+			};
+			name = Debug;
+		};
+		F46BBE4A2F3AC1D600AD90A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A1B2C3D4E5F6000000000002 /* KZviewerTests.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KZViewer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KZViewer";
+			};
+			name = Release;
+		};
+		F46BBE4C2F3AC1D600AD90A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A1B2C3D4E5F6000000000003 /* KZviewerUITests.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = KZviewer;
+			};
+			name = Debug;
+		};
+		F46BBE4D2F3AC1D600AD90A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A1B2C3D4E5F6000000000003 /* KZviewerUITests.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = KZviewer;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F46BBE1B2F3AC1D500AD90A7 /* Build configuration list for PBXProject "KZviewer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F46BBE432F3AC1D600AD90A7 /* Debug */,
+				F46BBE442F3AC1D600AD90A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F46BBE452F3AC1D600AD90A7 /* Build configuration list for PBXNativeTarget "KZviewer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F46BBE462F3AC1D600AD90A7 /* Debug */,
+				F46BBE472F3AC1D600AD90A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F46BBE482F3AC1D600AD90A7 /* Build configuration list for PBXNativeTarget "KZviewerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F46BBE492F3AC1D600AD90A7 /* Debug */,
+				F46BBE4A2F3AC1D600AD90A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F46BBE4B2F3AC1D600AD90A7 /* Build configuration list for PBXNativeTarget "KZviewerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F46BBE4C2F3AC1D600AD90A7 /* Debug */,
+				F46BBE4D2F3AC1D600AD90A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F46BBE182F3AC1D500AD90A7 /* Project object */;
+}

@@ -1,0 +1,8 @@
+# Local Xcode signing overrides (machine-specific)
+Config/LocalOverrides.xcconfig
+
+# macOS
+.DS_Store
+
+# Xcode per-user state (schemes, window layout, breakpoints, etc.)
+**/xcuserdata/
