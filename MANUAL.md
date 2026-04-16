@@ -10,13 +10,15 @@
 
 ## Window layout
 
-The app uses a **two-pane layout**:
+The app uses a **three-pane layout**: a sidebar on the left, with the attribute list and attribute value editor stacked on the right.
 
 ```
-┌────────────────────────┬──────────────────────────────────────────┐
-│        Sidebar          │              Detail area                 │
-│   (folder & file list)  │   (attribute list / value editor)        │
-└────────────────────────┴──────────────────────────────────────────┘
++----------------+--------------------+
+|                |    Attributes      |
+|    Sidebar     +--------------------+
+|   (Files)      |  Attribute Value   |
+|                |    (Editor)        |
++----------------+--------------------+
 ```
 
 ---
